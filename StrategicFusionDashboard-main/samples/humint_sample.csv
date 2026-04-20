@@ -1,0 +1,4 @@
+source_type,latitude,longitude,timestamp,metadata
+HUMINT,51.5074,-0.1278,2026-04-18T10:15:00Z,"{""description"":""Witness report near central area"",""confidence"":0.64,""agent"":""H-17""}"
+HUMINT,35.6895,139.6917,2026-04-18T13:05:00Z,"{""description"":""Field debrief indicates unusual activity"",""confidence"":0.77,""agent"":""H-03""}"
+

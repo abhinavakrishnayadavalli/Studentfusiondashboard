@@ -1,0 +1,61 @@
+.intelPopup {
+  width: 280px;
+  color: #0b0f16;
+}
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.pill {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background: rgba(255, 255, 255, 0.8);
+}
+.pill.osint {
+  background: rgba(0, 163, 255, 0.18);
+}
+.pill.humint {
+  background: rgba(255, 180, 0, 0.18);
+}
+.pill.imint {
+  background: rgba(150, 90, 255, 0.18);
+}
+.ts {
+  font-size: 11px;
+  opacity: 0.75;
+}
+.imgWrap {
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  margin: 8px 0;
+}
+.imgWrap img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.metaTitle {
+  font-weight: 700;
+  font-size: 12px;
+  margin-top: 8px;
+  margin-bottom: 6px;
+}
+.meta {
+  margin: 0;
+  padding: 8px;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  font-size: 11px;
+  max-height: 180px;
+  overflow: auto;
+}
+

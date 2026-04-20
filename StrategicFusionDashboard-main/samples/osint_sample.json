@@ -1,0 +1,26 @@
+[
+  {
+    "source_type": "OSINT",
+    "latitude": 40.7128,
+    "longitude": -74.006,
+    "timestamp": "2026-04-17T08:30:00Z",
+    "metadata": {
+      "description": "Social media post indicates traffic disruption",
+      "platform": "X",
+      "keyword": "checkpoint",
+      "confidence": 0.58
+    }
+  },
+  {
+    "source_type": "OSINT",
+    "latitude": 48.8566,
+    "longitude": 2.3522,
+    "timestamp": "2026-04-17T09:10:00Z",
+    "metadata": {
+      "description": "News report mentions protest movement",
+      "publisher": "ExampleNews",
+      "confidence": 0.71
+    }
+  }
+]
+
